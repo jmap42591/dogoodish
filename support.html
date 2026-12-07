@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DoGoodish – Support</title>
+<style>
+:root { color-scheme: light dark; --bg: #f4f6fb; --fg: #111827; --muted: #4b5563; --line: #d6dbe6; --link: #0b5bd3; --card: #ffffff; }
+@media (prefers-color-scheme: dark) { :root { --bg: #050b1a; --fg: #e8ecf5; --muted: #a3acc0; --line: #243049; --link: #62a8ff; --card: #0d1730; } }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--fg); font: 16px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+main { max-width: 760px; margin: 0 auto; padding: 32px 16px 64px; }
+nav { display: flex; gap: 18px; flex-wrap: wrap; margin-bottom: 28px; font-size: 15px; }
+a { color: var(--link); }
+h1 { font-size: 30px; line-height: 1.2; margin: 0 0 12px; }
+h2 { font-size: 21px; margin: 34px 0 10px; }
+p, li { color: var(--fg); }
+em { color: var(--muted); }
+code { font: 14px ui-monospace, SFMono-Regular, Menlo, monospace; overflow-wrap: anywhere; }
+.table { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; background: var(--card); border-radius: 12px; overflow: hidden; }
+th, td { text-align: left; vertical-align: top; padding: 10px 12px; border-bottom: 1px solid var(--line); font-size: 15px; }
+th { font-weight: 600; }
+footer { margin-top: 48px; color: var(--muted); font-size: 14px; }
+</style>
+</head>
+<body><main>
+<nav><a href="index.html">DoGoodish</a><a href="privacy.html">Privacy</a><a href="support.html">Support</a></nav>
+<h1>DoGoodish – Support</h1>
+
+<h2>How it works</h2>
+<ol>
+<li>Open the app. It shows today's task and how much of the day is left.</li>
+<li>Choose a pace: Slow Down, Standard or Step Up. The app suggests one from last night's sleep in Apple Health, and you can pick any of them.</li>
+<li>Do the task, then tap Complete. The app forges a wallpaper from a public-domain photo and today's phrase, with a metal finish that matches your pace.</li>
+<li>Tap Save to Photos, or set the wallpaper with the shortcut described below.</li>
+</ol>
+
+<h2>Common questions</h2>
+<p><strong>It says "No sleep data".</strong> The app found no sleep for last night in Apple Health, so it can't suggest a pace and you choose one yourself. Check that your iPhone or Apple Watch records sleep, and that DoGoodish may read it in Settings → Privacy &amp; Security → Health.</p>
+<p><strong>Can I change when it suggests Slow Down or Step Up?</strong> Yes. Open Settings in the app and change the sleep thresholds. Restore Defaults puts them back.</p>
+<p><strong>How do I set the wallpaper automatically?</strong> The app has a guide under Settings → Set Up the Wallpaper Shortcut, and a "?" button after you complete the task. In short: in the Shortcuts app, make a shortcut with the action "Get Daily Wallpaper" followed by "Set Wallpaper Photo", choose the Lock Screen, and turn Show Preview off. The first time it runs, iOS asks whether the shortcut may output the wallpaper; tap Always Allow.</p>
+<p><strong>Where did the wallpaper I saved go?</strong> Into your Photos library, in an album called "DoGoodish". If you gave the app limited access to your photos, iOS doesn't let it create or find an album, so it saves the wallpaper to the library only.</p>
+<p><strong>The Apple Watch app.</strong> The task and its completion are sent between the iPhone and the Apple Watch. If the Watch doesn't show today's task, open the app on the iPhone and make sure the Watch app is installed from the Watch app on the iPhone.</p>
+<p><strong>The photo isn't what I expected.</strong> The background is a public-domain picture found by theme, and it changes every day. It can't be chosen.</p>
+<p><strong>Is this medical advice?</strong> No. DoGoodish isn't a medical app and doesn't give medical advice. Check with a doctor before changing your sleep, activity or health routine.</p>
+<p><strong>What does the app do with my data?</strong> See the <a href="privacy.html">privacy policy</a>.</p>
+
+<h2>Contact</h2>
+<p>Questions, problems and ideas: <a href="https://github.com/jmap42591/dogoodish/issues">open an issue on GitHub</a>. Issues are public, so please don't put health information or screenshots of it in one.</p>
+
+<footer>DoGoodish is an independent app. Apple, iPhone, Apple Watch, Apple Health and Shortcuts are trademarks of Apple Inc.</footer>
+</main></body>
+</html>
